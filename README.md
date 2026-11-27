@@ -17,7 +17,7 @@ Data:
 |---|---|---|
 | ShapeNetCore.v2 (from shapenet.org) | any path, passed as `--shapenet_root` | Experiment 3 data, overview figure |
 | SuperPoint weights: `bash scripts/download_superpoint.sh` | `data/superpoint_v1.pth` | Experiment 2, SuperPoint row |
-| `e3_targets` from the data release | `data/e3_targets/` | Experiment 3 |
+| `e3_targets` (https://doi.org/10.5281/zenodo.24580645): `bash scripts/download_data.sh` | `data/e3_targets/` | Experiment 3 |
 
 `data/e3_targets/` holds the single-view responses of the 369 ShapeNet models of Experiment 3, as
 used for the thesis. Step 1 of Experiment 3 below regenerates them. The GPU rasterizer breaks depth
